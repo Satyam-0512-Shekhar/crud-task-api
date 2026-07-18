@@ -238,6 +238,20 @@ Test every endpoint using the **Try it out** button.
 
 ---
 
+## API Preview
+
+### Swagger UI
+
+![Swagger UI](docs/swagger-ui.png)
+
+### CRUD Endpoints
+
+- GET /tasks
+- GET /tasks/{task_id}
+- POST /tasks
+- PUT /tasks/{task_id}
+- DELETE /tasks/{task_id}
+
 ## Author
 
 **Satyam**
