@@ -16,16 +16,8 @@ class TaskCreate(TaskBase):
 
 
 class TaskUpdate(BaseModel):
-    title: Optional[str] = Field(
-        None,
-        min_length=1,
-        max_length=200,
-        description="Updated task title"
-    )
-    done: Optional[bool] = Field(
-        None,
-        description="Task completion status"
-    )
+    title: Optional[str] = None
+    done: Optional[bool] = None
 
 
 class Task(TaskBase):
@@ -34,3 +26,16 @@ class Task(TaskBase):
 
     class Config:
         from_attributes = True
+
+
+# ---------- Background Job Models ----------
+
+class JobResponse(BaseModel):
+    job_id: int
+    status: str
+
+
+class JobStatus(BaseModel):
+    job_id: int
+    status: str
+    result: Optional[str] = None
